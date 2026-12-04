@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripTales - Travel Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>✈ TripTales</h1>
+        <p>Share Your Journey, Inspire the World!</p>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h2>Write Your Travel Story</h2>
+
+            <form id="storyForm">
+                <label for="title">Story Title:</label>
+                <input type="text" id="title"
+                       placeholder="Enter your story title">
+
+                <label for="story">Your Travel Story:</label>
+                <textarea id="story"
+                          placeholder="Write your travel experience..."
+                          rows="6"></textarea>
+
+                <button type="submit">Post Story</button>
+            </form>
+
+            <p id="message"></p>
+        </section>
+
+        <section class="stories-section">
+            <h2>Travel Stories</h2>
+            <div id="stories">
+                <article class="story-card">
+                    <h3>My Trip to Ooty</h3>
+                    <p>Ooty is a beautiful hill station with
+                    amazing mountains, gardens and cool weather.
+                    I enjoyed my trip with my family!</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TripTales | Explore. Travel. Share.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
